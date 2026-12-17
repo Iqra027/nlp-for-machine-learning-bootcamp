@@ -19,4 +19,4 @@ The Linear SVM achieved the best validation macro F1-score and was selected as t
 
 **GitHub Repository:**
 
-https://github.com/lqra027/imdb-sentiment-analysis
+https://github.com/Iqra027/imdb-sentiment-analysis
